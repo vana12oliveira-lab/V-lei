@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e8f5e9, #e3f2fd);
+  color: #333;
+}
+
+header {
+  background: linear-gradient(90deg, #a5d6a7, #81d4fa);
+  padding: 25px;
+  text-align: center;
+  font-size: 36px;
+  font-weight: 800;
+}
+
+nav {
+  background-color: #fffde7;
+  padding: 12px;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.container {
+  padding: 30px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 10px 0;
+}
